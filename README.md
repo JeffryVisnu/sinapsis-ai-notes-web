@@ -26,8 +26,8 @@ Dokumentasi teknis lengkap ada di [GUIDES.md](GUIDES.md).
 ## 🚀 Menjalankan Secara Lokal
 
 ```bash
-git clone https://github.com/JeffryVisnu/sinapsis-frontend.git
-cd sinapsis-frontend
+git clone https://github.com/JeffryVisnu/sinapsis-ai-notes-web.git
+cd sinapsis-ai-notes-web
 bun install        # atau npm install
 # buat file .env.local dan isi variabel lingkungan (lihat bagian Environment Configuration di GUIDES.md)
 bun dev            # atau npm run dev
